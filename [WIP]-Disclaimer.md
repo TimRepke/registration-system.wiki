@@ -1,5 +1,9 @@
 ## Sketch
 
+### Definitionen
+- wer oder was ist _Organisation/Verantwortlicher_
+- wer ist _"Vertragsnehmer"_
+
 ### Geld
 - rechtzeitig überweisen, wenn nicht ??
 - Vorleistung muss bis zur Deadline vollständig erbracht sein
