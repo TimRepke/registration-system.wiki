@@ -2,6 +2,11 @@
 
 ### Geld
 - rechtzeitig überweisen, wenn nicht ??
+- vorleistung muss bis zur deadline vollständig erbracht sein
+- differenzbetrag wird zusammen mit förderung nach der fahrt erstattet
+- keine garantie für förderung
+- differenzbetrag wird anhand der bei der anmeldung gegebenen daten ermittelt (d.h. wer angibt bus/bahn zu fahren, bezahlt das auch)
+- durch individuen zusätzlich entstandene kosten werden durch diese person getragen (z.B. schäden, nachträglich zu bus/bahn gewechselt)
 
 ### Rücktritt
 - Rücktritt nur wenn jmd von Warteliste einspringt, sonst selbst Ersatz finden
@@ -14,7 +19,8 @@
 - von Eltern unterschriebenen Muttizettel nachweisen, sonst nicht mitfahren
 
 ### Sonstiges
+- anmeldung verbindlich
 - kein anspruch auf die fahrt
-- keine haftung für schäden
-- keine garantie für förderung
+- keine haftung für schäden/verlust
 - verantwortlicher kann wechseln
+- organisation nach bestem wissen und gewissen
