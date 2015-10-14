@@ -18,4 +18,3 @@
 - keine haftung für schäden
 - keine garantie für förderung
 - verantwortlicher kann wechseln
-- 
