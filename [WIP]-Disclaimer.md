@@ -2,11 +2,12 @@
 
 ### Geld
 - rechtzeitig überweisen, wenn nicht ??
-- vorleistung muss bis zur deadline vollständig erbracht sein
-- differenzbetrag wird zusammen mit förderung nach der fahrt erstattet
-- keine garantie für förderung
-- differenzbetrag wird anhand der bei der anmeldung gegebenen daten ermittelt (d.h. wer angibt bus/bahn zu fahren, bezahlt das auch)
-- durch individuen zusätzlich entstandene kosten werden durch diese person getragen (z.B. schäden, nachträglich zu bus/bahn gewechselt)
+- Vorleistung muss bis zur Deadline vollständig erbracht sein
+- Differenzbetrag wird zusammen mit Förderung nach der Fahrt erstattet
+- keine Garantie für Förderung
+- Kostenprognose/Kalkulation nicht verbindlich
+- Differenzbetrag wird anhand der bei der Anmeldung gegebenen Daten ermittelt (d.h. wer angibt Bus/Bahn zu fahren, bezahlt das auch)
+- durch Individuen zusätzlich entstandene Kosten werden durch diese Person getragen (z.B. Schäden, nachträglich zu Bus/Bahn gewechselt)
 
 ### Rücktritt
 - Rücktritt nur wenn jmd von Warteliste einspringt, sonst selbst Ersatz finden
@@ -14,13 +15,16 @@
 - falls schon überwiesen: Geld erst später zurück
 
 ### Minderjährig
-- kein alkohol
+- kein Alkohol
 - Weisungen der Aufsicht Folge leisten
 - von Eltern unterschriebenen Muttizettel nachweisen, sonst nicht mitfahren
 
 ### Sonstiges
-- anmeldung verbindlich
-- kein anspruch auf die fahrt
-- keine haftung für schäden/verlust
-- verantwortlicher kann wechseln
-- organisation nach bestem wissen und gewissen
+- Anmeldung verbindlich
+- Anmeldung !== Anspruch auf die Fahrt
+- keine Haftung für Schäden/Verlust
+- Verantwortlicher kann wechseln
+- Organisation nach bestem Wissen und Gewissen
+- Hausordnung befolgen
+- Weisungen der Organisation oder durch Organisation ermächtigten Folge leisten
+- Organisation verpflichtet sich Kostenaufstellung nach der Fahrt auf Nachfrage offenzulegen
