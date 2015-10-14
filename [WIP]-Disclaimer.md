@@ -1,7 +1,7 @@
 ## Sketch
 
 ### Definitionen
-- wer oder was ist _Organisation/Verantwortlicher_
+- wer oder was ist _Organisation/Verantwortlicher_ (Vorschlag: der/die auf der Anmeldeseite namentlich genannt wird)
 - wer ist _"Vertragsnehmer"_
 
 ### Geld
