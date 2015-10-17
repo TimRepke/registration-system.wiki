@@ -24,6 +24,7 @@
 - von Eltern unterschriebenen Muttizettel nachweisen, sonst nicht mitfahren
 
 ### Sonstiges
+- nur Leute, die an der HU in einen Informatik Studiengang eingeschrieben sind (MonoBSc,Kombi,...)
 - Anmeldung verbindlich
 - Anmeldung !== Anspruch auf die Fahrt
 - keine Haftung für Schäden/Verlust
