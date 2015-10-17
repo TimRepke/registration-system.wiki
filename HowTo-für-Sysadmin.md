@@ -36,3 +36,8 @@ Create files and adjust CHMOD for
 # Updating
 
 _TODO_
+
+# Further notes
+
+You could add the the config file in your local gitignore file to prevent overrides on updates.
+In case you do that, remember to check for necessary updates.
