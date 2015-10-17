@@ -4,6 +4,15 @@
 - MySQL (other databases might work, check the medoo framework)
 - Apache 2.4
 
+# User management
+
+1. Send out the link to `passwd/index.html` to the new user. They'll send their encrypted password back.
+2. go to `<host>/admin/?page=admin`
+3. log in as a superadmin
+4. edit the users.txt in the textbox and save (pay attention that the file was saved correctly)
+
+Alternatively you can edit the `passwd/users.txt` file directly.
+
 # Initial Deploy
 
 ### Database setup
